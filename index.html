@@ -322,7 +322,7 @@
                 const data = await response.json();
                 
                 if (data.secure_url) {
-                    document.getElementById('status-text').innerHTML = '✨ 撮影完了！ ✨<br>メッセージありがとうございました。<br><br><span style="font-size:16px; color:#666;">画面を閉じて終了してください</span>';
+                    document.getElementById('status-text').innerHTML = '撮影完了！ ✨<br>メッセージありがとうございました！<br><br><span style="font-size:16px; color:#666;">撮り直しをしたい方は画面をリロードして再撮影してください</span>';
                 } else {
                     throw new Error('Upload failed: ' + (data.error ? data.error.message : 'Unknown error'));
                 }
